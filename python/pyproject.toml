@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=77", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "eegpipe"
+version = "1.0.0"
+description = "Validated EEG processing workflow: preprocessing, ICA/ICLabel, spectral (specparam, IAF) and wPLI2 connectivity features, QC and provenance"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+authors = [{ name = "Mehran Rezvanpour" }]
+dependencies = [
+  "mne>=1.6",
+  "mne-icalabel>=0.6",
+  "python-picard>=0.7",
+  "onnxruntime",
+  "numpy",
+  "scipy",
+  "pandas",
+  "matplotlib",
+  "pyyaml",
+  "fooof>=1.1",
+]
+
+[project.optional-dependencies]
+validation = ["mne-connectivity>=0.6", "pytest"]
+
+[project.scripts]
+eegpipe = "eegpipe.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

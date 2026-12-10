@@ -1,0 +1,12 @@
+# Project profile: OpenNeuro ds007526 (Parkinson's disease, rest and treadmill walking; EGI 65-channel net, 250 Hz).
+# Everything not listed here uses the package defaults (the validated v3.1 parameters).
+io:
+  eog_channels: [EOG1, EOG2, EOG3, EOG4]
+  rename: {VREF: Cz}          # EGI vertex reference = Cz, zero-valued in the file
+  reference_channel: Cz       # kept in the average reference, left out of bad-channel detection
+  montage: standard_1005
+filters:
+  notch_hz: [50.0, 100.0]     # European mains
+spatial:
+  linked_reference: [TP9, TP10]
+  exclude_from_maps: [TP9, TP10, Cz]
