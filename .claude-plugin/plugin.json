@@ -1,0 +1,23 @@
+{
+  "name": "eeg-pipeline",
+  "version": "0.1.0",
+  "description": "A validated framework for EEG processing: project setup, preprocessing (filters, bad channels, ICA + ICLabel, epochs), spectral features (band power, specparam, IAF), connectivity and spatial representations (wPLI², CSD), and validation/QC, with a tested Python package (eegpipe).",
+  "author": {
+    "name": "Mehran Rezvanpour"
+  },
+  "license": "MIT",
+  "keywords": [
+    "eeg",
+    "mne-python",
+    "preprocessing",
+    "ica",
+    "iclabel",
+    "specparam",
+    "fooof",
+    "iaf",
+    "wpli",
+    "csd",
+    "neuroscience",
+    "signal-processing"
+  ]
+}

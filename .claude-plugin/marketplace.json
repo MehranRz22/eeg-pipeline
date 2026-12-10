@@ -1,0 +1,15 @@
+{
+  "name": "mehran-eeg",
+  "owner": {
+    "name": "Mehran Rezvanpour"
+  },
+  "description": "EEG signal-processing plugins by Mehran Rezvanpour.",
+  "plugins": [
+    {
+      "name": "eeg-pipeline",
+      "source": "./",
+      "description": "Validated EEG processing framework: preprocessing (filters, bad channels, ICA + ICLabel, epochs), spectral features (band power, specparam, IAF), connectivity and spatial representations (wPLI², CSD), and validation/QC, with the eegpipe Python package.",
+      "version": "0.1.0"
+    }
+  ]
+}
